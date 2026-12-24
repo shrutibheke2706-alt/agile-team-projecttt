@@ -13,4 +13,4 @@ mini project for agile practicall
  -markdown
  ##braching strategy
  -main:stable code
- -feature brancess:individual features
+ -feature brancess:individual featuress
